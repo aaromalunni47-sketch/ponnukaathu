@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Kaathu ❤️</title>
+
+<style>
+:root {
+    --gold: #d4af37;
+    --bg: #1a0205;
+}
+
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    background: var(--bg);
+    color: white;
+}
+
+/* 🌙 GENERAL SECTIONS */
+.section {
+    padding: 120px 20px;
+    text-align: center;
+    max-width: 900px;
+    margin: auto;
+}
+
+/* 💖 INTRO */
+#page1 {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle,#4a060f,#1a0205);
+    position: fixed;
+    width: 100%;
+    z-index: 10;
+    transition: 1.5s;
+}
+
+.name {
+    position: absolute;
+    top: 25%;
+    font-size: 3rem;
+    color: var(--gold);
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px gold; }
+    to { text-shadow: 0 0 40px gold; }
+}
+
+.btn {
+    padding: 20px 50px;
+    border: 2px solid gold;
+    color: gold;
+    text-decoration: none;
+}
+
+/* REVEAL */
+#open:target ~ #page1 { transform: translateY(-100%); }
+#open:target ~ #page2 { opacity: 1; padding-top: 0; }
+
+#page2 {
+    padding-top: 100vh;
+    opacity: 0;
+    transition: 2s;
+}
+
+/* 💌 TEXT */
+.quote {
+    font-size: 1.8rem;
+    line-height: 2;
+    font-style: italic;
+    color: #f5e6c8;
+}
+
+.para {
+    font-size: 1.2rem;
+    line-height: 2;
+    margin-top: 20px;
+}
+
+/* 🖼️ CREATIVE PHOTO LAYOUT */
+.gallery {
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+    padding: 60px 20px;
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+/* alternate layout */
+.row:nth-child(even) {
+    flex-direction: row-reverse;
+}
+
+.row img {
+    width: 280px;
+    height: 360px;
+    object-fit: cover;
+    transition: 0.5s;
+    border-radius: 10px;
+}
+
+.row img:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 25px gold;
+}
+
+.row .text {
+    max-width: 400px;
+}
+
+/* 🖼️ FRAME SECTION */
+.frames {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap: 40px;
+    padding: 60px;
+}
+
+.frame {
+    border: 10px solid gold;
+    padding: 10px;
+}
+
+.frame img {
+    width: 100%;
+}
+
+/* 🎁 FINAL */
+.final {
+    font-size: 2.5rem;
+    color: gold;
+    margin-top: 100px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div id="open"></div>
+
+<!-- INTRO -->
+<div id="page1">
+    <div class="name">KAATHU ❤️</div>
+    <a href="#open" class="btn">Open My Heart</a>
+</div>
+
+<div id="page2">
+
+<!-- 💌 FIRST MESSAGE -->
+<div class="section">
+    <p class="quote">
+        "Kaathu... from the moment you came into my life,
+        everything started to feel more beautiful ❤️"
+    </p>
+</div>
+
+<!-- 📖 STORY -->
+<div class="section">
+    <p class="para">
+        I still remember the first time we talked...  
+        it didn’t feel like something new,  
+        it felt like something I was always waiting for.
+    </p>
+</div>
+
+<!-- 🖼️ MEMORY STORY -->
+<div class="gallery">
+
+<div class="row">
+    <img src="images/1.jpeg">
+    <div class="text">
+        <p class="para">
+            This moment… I didn’t realize it then,
+            but it became one of my favorite memories.
+        </p>
+    </div>
+</div>
+
+<div class="row">
+    <img src="images/2.jpeg">
+    <div class="text">
+        <p class="para">
+            Every smile of yours feels like home to me.
+        </p>
+    </div>
+</div>
+
+<div class="row">
+    <img src="images/3.jpeg">
+    <div class="text">
+        <p class="para">
+            Time with you is never enough…
+        </p>
+    </div>
+</div>
+
+</div>
+
+<!-- 💖 EMOTIONAL -->
+<div class="section">
+    <p class="quote">
+        "You are not just someone I love…  
+        you are my peace, my happiness, my everything."
+    </p>
+</div>
+
+<!-- 🖼️ FRAMES -->
+<div class="frames">
+    <div class="frame"><img src="images/4.jpeg"></div>
+    <div class="frame"><img src="images/5.jpeg"></div>
+    <div class="frame"><img src="images/6.jpeg"></div>
+    <div class="frame"><img src="images/7.jpeg"></div>
+    <div class="frame"><img src="images/8.jpeg"></div>
+    <div class="frame"><img src="images/9.jpeg"></div>
+</div>
+
+<!-- 🌙 FINAL -->
+<div class="section">
+    <p class="final">
+        Will you stay with me forever, Kaathu? ❤️
+    </p>
+</div>
+
+</div>
+
+</body>
+</html>
